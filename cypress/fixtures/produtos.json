@@ -1,0 +1,22 @@
+{
+  "produtoValido": {
+    "nome": "Teclado Gamer Cypress",
+    "sku": "CYP-001",
+    "categoria": "Eletrônicos",
+    "fornecedor": "Fornecedor Cypress",
+    "quantidade": 10,
+    "estoqueMinimo": 2,
+    "preco": 199.90,
+    "localizacao": "Corredor A - Prateleira 1"
+  },
+  "produtoDuplicado": {
+    "nome": "Teclado Gamer Cypress Duplicado",
+    "sku": "CYP-001",
+    "categoria": "Eletrônicos",
+    "fornecedor": "Fornecedor Cypress",
+    "quantidade": 5,
+    "estoqueMinimo": 2,
+    "preco": 199.90,
+    "localizacao": "Corredor A - Prateleira 2"
+  }
+}

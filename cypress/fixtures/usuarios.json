@@ -1,0 +1,10 @@
+{
+  "usuarioValido": {
+    "email": "admin@stockflow.com",
+    "senha": "123456"
+  },
+  "usuarioInvalido": {
+    "email": "admin@stockflow.com",
+    "senha": "senhaerrada"
+  }
+}
